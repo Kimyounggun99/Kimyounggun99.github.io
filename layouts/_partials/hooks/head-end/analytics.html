@@ -1,0 +1,24 @@
+{{ if hugo.IsProduction }}
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-8HXMKG9C2K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-8HXMKG9C2K');
+</script>
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/9.10.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/9.10.0/firebase-analytics.js";
+  const firebaseConfig = {
+    apiKey: "AIzaSyALKL34-NzOtC4AVD6DHhrKBTQ0EwcxrGc",
+    authDomain: "github-younggunkim.firebaseapp.com",
+    projectId: "github-younggunkim",
+    storageBucket: "github-younggunkim.appspot.com",
+    messagingSenderId: "865115492405",
+    appId: "1:865115492405:web:8553751c42194b9c59e17c",
+    measurementId: "G-MG9TK16BEF"
+  };
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+{{ end }}
