@@ -118,6 +118,9 @@ sections:
       <li> Advisor : <a href="https://sites.google.com/cornell.edu/youngseokim" rel="noopener noreferrer" target="_blank"> Prof. Youngseo Kim </a>
       </li>
       <li>Fully funded by UCLA as GSR</li>
+      <ul class="edu-check">
+      <li>Current GPA: 4.0/4.0 </li>
+      </ul>
       </ul>
       </div>
       <div class="resume-item">
@@ -155,10 +158,10 @@ sections:
       <div class="resume-item">
       <h4>Specialties </h4>
       <ul>
-      <li>Deep Learning, Machine Learning, Computer Vision,</li>
+      <li>Optimization, Reinforcement Learning</li>
       </ul>
       <ul>
-      <li>Large Language Models, Dataset &amp; Benchmark Curation</li>
+      <li>Deep Learning, Computer Vision</li>
       </ul>
       </div>
       <div class="resume-item">
@@ -170,26 +173,14 @@ sections:
       <div class="resume-item">
       <h4>Frameworks </h4>
       <ul>
-      <li>Pytorch, OpenCV, Huggingface Transformers</li>
+      <li>Optimization: Gurobi, MOSEK, OR-Tools</li>
+      <li>AI: Pytorch, OpenCV, Hugging Face Transformers</li>
       </ul>
       </div>
       <div class="resume-item">
       <h4>Operating System </h4>
       <ul>
       <li>Linux, Windows</li>
-      </ul>
-      </div>
-      <div class="resume-item">
-      <h4>Software </h4>
-      <ul>
-      <li>CAD: Solidworks, Analysis: Ansys workbench</li>
-      </ul>
-      </div>
-      <div class="resume-item">
-      <h4>Embedded &amp; Manufacturing </h4>
-      <ul>
-      <li>Embedded: Arduino, Raspberry pi</li>
-      <li>Manufacturing: 3D printing, Laser cutting</li>
       </ul>
       </div>
       </div>

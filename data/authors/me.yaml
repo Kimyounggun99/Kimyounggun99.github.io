@@ -6,14 +6,13 @@ name:
   given: Younggun
   family: Kim
 role: Ph.D. Student
-bio: "<div class=\"description\">\n<p> Hi, thank you for visiting my profile. I am a Ph.D. student at the University\
-  \ of California, Los Angeles (UCLA), advised by <a href=\"https://sites.google.com/cornell.edu/youngseokim\" style=\"\
-  font-weight: bold;\" target=\"_blank\">Prof. Youngseo Kim</a>  . I received my M.S. in Civil Engineering from\
-  \ the University of Central Florida in the United States, under the guidance of <a href=\"https://scholar.google.com/citations?user=Cp4F4JkAAAAJ&amp;hl=en\"\
-  \ style=\"font-weight: bold;\" target=\"_blank\">Prof. Mohamed Abdel-Aty</a> and my B.S. in Mechanical Engineering\
-  \ from Ajou University in South Korea. \n              <br/><br/>\n              With core abilities in deep learning\
-  \ and computer vision, I have developed cutting-edge frameworks for real-world applications including intelligent\
-  \ transportation systems and autonomous vehicles.\n              <br/><br/>\n</p></div>"
+bio: "<div class=\"description\">\n<p> Hi, thank you for visiting my profile. I am a Ph.D. student at the HUMAN Lab,\
+  \ UCLA, advised by <a href=\"https://sites.google.com/cornell.edu/youngseokim\" style=\"\
+  font-weight: bold;\" target=\"_blank\">Prof. Youngseo Kim</a>.\n              <br/><br/>\n              My research\
+  \ lies at the intersection of transportation system operations and cyber-physical systems. I aim to tackle\
+  \ fundamental challenges in modeling and operating complex mobility systems in the presence of uncertainty,\
+  \ dynamic system conditions, and interactions among multiple stakeholders. Methodologically, I am interested\
+  \ in mathematical optimization, deep learning, and reinforcement learning.\n              <br/><br/>\n</p></div>"
 affiliations:
 - name: University of California, Los Angeles (UCLA)
   url: https://www.ucla.edu/
